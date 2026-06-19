@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Zain Abbas Ashraf Chodhary — AI/ML Engineer</title>
+  <title>Ali Zar Chaudhry — Senior AI Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -460,7 +460,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: 60% 30%;
+      object-position: center 18%;
       display: block;
       border-radius: 50%;
       transition: transform 0.6s var(--ease-smooth), filter 0.6s;
@@ -1568,6 +1568,8 @@
     .edu-step[data-level="degree"] { --edu-accent: #a855f7; }
     .edu-step[data-level="college"] { --edu-accent: #6C63FF; }
     .edu-step[data-level="school"] { --edu-accent: #00D4FF; }
+    .edu-step[data-level="course"] { --edu-accent: #22d3ee; }
+    .edu-step[data-level="cert"] { --edu-accent: #f472b6; }
 
     .edu-card {
       border: 1px solid var(--glass-border);
@@ -1771,7 +1773,7 @@
       height: 100%;
       border-radius: 50%;
       object-fit: cover;
-      object-position: 48% 54%;
+      object-position: center 18%;
       display: block;
     }
 
@@ -1880,12 +1882,14 @@
 
     .contact-social-row {
       display: flex;
+      flex-wrap: wrap;
       gap: 0.75rem;
       margin-top: auto;
     }
 
     .social-link {
-      flex: 1;
+      flex: 1 1 calc(33.333% - 0.5rem);
+      min-width: 120px;
       height: 48px;
       border: 1px solid var(--glass-border);
       display: flex;
@@ -2299,7 +2303,7 @@
   <!-- Nav -->
   <div class="nav-overlay" id="nav-overlay"></div>
   <nav id="nav">
-    <div class="nav-logo gradient-text">ZAAC</div>
+    <div class="nav-logo gradient-text">AZC</div>
     <ul class="nav-links" id="nav-links">
       <li><a href="#hero">Home</a></li>
       <li><a href="#about">About</a></li>
@@ -2323,13 +2327,13 @@
       <div class="hero-parallax-wrap" data-parallax="0.08">
         <div class="hero-eyebrow" id="hero-eyebrow">
           <span class="hero-eyebrow-dot"></span>
-          AI/ML Engineer
+          Senior AI Engineer · AI & Risk Manager @ EY
         </div>
         <h1 id="hero-name">
-          <span class="hero-line"><span class="hero-line-text">Zain Abbas</span></span>
-          <span class="hero-line accent"><span class="hero-line-text">Ashraf Chodhary</span></span>
+          <span class="hero-line"><span class="hero-line-text">Ali Zar</span></span>
+          <span class="hero-line accent"><span class="hero-line-text">Chaudhry</span></span>
         </h1>
-        <p id="hero-tagline">Building intelligent systems with Python, AI agents, LLMs, RAG pipelines & MCP integration.</p>
+        <p id="hero-tagline">AI & Risk Manager @ EY · Senior AI Engineer — MCP servers, RL-Gym platforms, multi-agent architectures, RAG pipelines & enterprise AI systems.</p>
         <div class="hero-actions" id="hero-actions">
           <a href="#projects" class="btn-primary interactive" id="hero-cta">See My Work <span class="arrow">→</span></a>
           <a href="#contact" class="btn-secondary interactive">Contact Me</a>
@@ -2344,25 +2348,29 @@
       <h2 class="section-title gradient-text">Building Intelligent Systems</h2>
       <div class="about-grid">
         <div class="about-photo" id="about-photo">
-          <img src="photo.png" alt="Zain Abbas Ashraf Chodhary" width="600" height="600" loading="lazy"/>
+          <img src="photo.png?v=1" alt="Ali Zar Chaudhry" width="600" height="600" loading="eager" decoding="async"/>
         </div>
         <div>
           <p class="about-bio" id="about-bio">
-            I am an aspiring AI/ML Engineer with hands-on experience in Python, AI agents, MCP integration,
-            LLMs, RAG pipelines, and vector databases. I have designed and developed intelligent applications,
-            gaining deep exposure to real-world AI system architecture and modern development workflows.
+            Senior AI Engineer and Risk Manager of comprehensive experience spanning AI Engineering, LLM Systems,
+            Multi-Agent Architectures, Reinforcement Learning Environments, Full Stack Development (Backend, Frontend, DevOps),
+            Cloud Infrastructure, and Distributed Systems. Proven expertise in designing high-performance Model Context Protocol (MCP)
+            servers, RL-Gym evaluation platforms, and scalable RAG architectures. Track record of building production-grade AI systems
+            from concept to deployment — autonomous agent platforms, secure tool-calling systems, and enterprise-scale backend services.
+            Expert in Python, Django, FastAPI, Docker, Kubernetes, AWS, GCP, and Azure; microservices design, CI/CD pipelines,
+            and performance optimization for high-availability applications.
           </p>
           <div class="stats-grid">
             <div class="stat-item">
-              <div class="stat-number" data-target="1">0</div>
+              <div class="stat-number" data-target="6">0</div>
               <div class="stat-label">Years Experience</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number" data-target="10">0</div>
-              <div class="stat-label">Projects Built</div>
+              <div class="stat-number" data-target="12">0</div>
+              <div class="stat-label">Projects Delivered</div>
             </div>
             <div class="stat-item">
-              <div class="stat-number" data-target="5">0</div>
+              <div class="stat-number" data-target="50">0</div>
               <div class="stat-label">Technologies</div>
             </div>
           </div>
@@ -2417,35 +2425,35 @@
             </svg>
           </div>
           <div class="cat-rings">
-            <div class="cat-orbit" data-percent="86" data-cat="ai">
+            <div class="cat-orbit" data-percent="94" data-cat="ai">
               <div class="orbit-svg-wrap">
                 <div class="orbit-ring-outer"></div>
                 <div class="orbit-pulse"></div>
                 <svg class="orbit-svg" viewBox="0 0 140 140"><circle class="orbit-track" cx="70" cy="70" r="58"/><circle class="orbit-progress" cx="70" cy="70" r="58"/></svg>
                 <div class="orbit-core"><span class="orbit-pct">0</span><span class="orbit-unit">%</span></div>
               </div>
-              <h3 class="orbit-name">AI & Machine Learning</h3>
-              <span class="orbit-tag">4 skills</span>
+              <h3 class="orbit-name">AI & LLM Systems</h3>
+              <span class="orbit-tag">7 skills</span>
             </div>
-            <div class="cat-orbit" data-percent="84" data-cat="back">
+            <div class="cat-orbit" data-percent="91" data-cat="back">
               <div class="orbit-svg-wrap">
                 <div class="orbit-ring-outer"></div>
                 <div class="orbit-pulse"></div>
                 <svg class="orbit-svg" viewBox="0 0 140 140"><circle class="orbit-track" cx="70" cy="70" r="58"/><circle class="orbit-progress" cx="70" cy="70" r="58"/></svg>
                 <div class="orbit-core"><span class="orbit-pct">0</span><span class="orbit-unit">%</span></div>
               </div>
-              <h3 class="orbit-name">Backend & Infra</h3>
-              <span class="orbit-tag">4 skills</span>
+              <h3 class="orbit-name">Backend & Cloud</h3>
+              <span class="orbit-tag">7 skills</span>
             </div>
-            <div class="cat-orbit" data-percent="85" data-cat="int">
+            <div class="cat-orbit" data-percent="90" data-cat="int">
               <div class="orbit-svg-wrap">
                 <div class="orbit-ring-outer"></div>
                 <div class="orbit-pulse"></div>
                 <svg class="orbit-svg" viewBox="0 0 140 140"><circle class="orbit-track" cx="70" cy="70" r="58"/><circle class="orbit-progress" cx="70" cy="70" r="58"/></svg>
                 <div class="orbit-core"><span class="orbit-pct">0</span><span class="orbit-unit">%</span></div>
               </div>
-              <h3 class="orbit-name">Integration & Tools</h3>
-              <span class="orbit-tag">3 skills</span>
+              <h3 class="orbit-name">Data & Integration</h3>
+              <span class="orbit-tag">7 skills</span>
             </div>
           </div>
           <p class="hub-label">Core Competency Matrix</p>
@@ -2455,35 +2463,35 @@
           <div class="skill-col" data-cat="ai">
             <div class="skill-col-head">
               <span class="skill-col-dot"></span>
-              <h3>AI & Machine Learning</h3>
+              <h3>AI & LLM Systems</h3>
             </div>
             <div class="skill-rows">
+              <div class="skill-row" data-percent="96">
+                <div class="skill-row-top"><span class="skill-row-name">LLM Systems & RAG</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="94">
+                <div class="skill-row-top"><span class="skill-row-name">Multi-Agent Systems</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="93">
+                <div class="skill-row-top"><span class="skill-row-name">LangChain · LangGraph · CrewAI</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
               <div class="skill-row" data-percent="92">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">LLMs & Gen AI</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
+                <div class="skill-row-top"><span class="skill-row-name">MCP & Agent Orchestration</span><span class="skill-row-pct">0%</span></div>
                 <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
               </div>
-              <div class="skill-row" data-percent="88">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">RAG Pipelines</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
+              <div class="skill-row" data-percent="91">
+                <div class="skill-row-top"><span class="skill-row-name">RL-Gym & Agent Evaluation</span><span class="skill-row-pct">0%</span></div>
                 <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
               </div>
-              <div class="skill-row" data-percent="85">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">Agentic AI</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
+              <div class="skill-row" data-percent="90">
+                <div class="skill-row-top"><span class="skill-row-name">Prompt Engineering</span><span class="skill-row-pct">0%</span></div>
                 <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
               </div>
-              <div class="skill-row" data-percent="80">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">Machine Learning</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
+              <div class="skill-row" data-percent="89">
+                <div class="skill-row-top"><span class="skill-row-name">NLP · Transformers · OpenCV</span><span class="skill-row-pct">0%</span></div>
                 <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
               </div>
             </div>
@@ -2492,35 +2500,35 @@
           <div class="skill-col" data-cat="back">
             <div class="skill-col-head">
               <span class="skill-col-dot"></span>
-              <h3>Backend & Infra</h3>
+              <h3>Backend & Cloud</h3>
             </div>
             <div class="skill-rows">
+              <div class="skill-row" data-percent="96">
+                <div class="skill-row-top"><span class="skill-row-name">Python · JavaScript · C++</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="94">
+                <div class="skill-row-top"><span class="skill-row-name">Django · DRF · FastAPI · Flask</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="92">
+                <div class="skill-row-top"><span class="skill-row-name">PostgreSQL · MongoDB · Redis</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="91">
+                <div class="skill-row-top"><span class="skill-row-name">Docker · Kubernetes · CI/CD</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
               <div class="skill-row" data-percent="90">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">Python</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
+                <div class="skill-row-top"><span class="skill-row-name">AWS · GCP · Azure</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="88">
+                <div class="skill-row-top"><span class="skill-row-name">Microservices & System Design</span><span class="skill-row-pct">0%</span></div>
                 <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
               </div>
               <div class="skill-row" data-percent="87">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">FastAPI</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
-                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
-              </div>
-              <div class="skill-row" data-percent="82">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">Docker</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
-                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
-              </div>
-              <div class="skill-row" data-percent="75">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">AWS EC2</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
+                <div class="skill-row-top"><span class="skill-row-name">Celery · WebSocket · GraphQL</span><span class="skill-row-pct">0%</span></div>
                 <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
               </div>
             </div>
@@ -2529,28 +2537,35 @@
           <div class="skill-col" data-cat="int">
             <div class="skill-col-head">
               <span class="skill-col-dot"></span>
-              <h3>Integration & Tools</h3>
+              <h3>Data & Integration</h3>
             </div>
             <div class="skill-rows">
               <div class="skill-row" data-percent="93">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">MCP Servers</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
+                <div class="skill-row-top"><span class="skill-row-name">Pinecone · Weaviate · Qdrant</span><span class="skill-row-pct">0%</span></div>
                 <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
               </div>
-              <div class="skill-row" data-percent="78">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">Stripe & Webhooks</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
+              <div class="skill-row" data-percent="91">
+                <div class="skill-row-top"><span class="skill-row-name">Power BI · Tableau · SSIS · DAX</span><span class="skill-row-pct">0%</span></div>
                 <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
               </div>
-              <div class="skill-row" data-percent="85">
-                <div class="skill-row-top">
-                  <span class="skill-row-name">Vector Databases</span>
-                  <span class="skill-row-pct">0%</span>
-                </div>
+              <div class="skill-row" data-percent="90">
+                <div class="skill-row-top"><span class="skill-row-name">Selenium · Scrapy · BeautifulSoup</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="89">
+                <div class="skill-row-top"><span class="skill-row-name">PyTorch · TensorFlow · Scikit-learn</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="88">
+                <div class="skill-row-top"><span class="skill-row-name">Stripe · WhatsApp API · Chrome Ext.</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="87">
+                <div class="skill-row-top"><span class="skill-row-name">Git · Jenkins · GitHub Actions</span><span class="skill-row-pct">0%</span></div>
+                <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
+              </div>
+              <div class="skill-row" data-percent="86">
+                <div class="skill-row-top"><span class="skill-row-name">ZKTeco Biometric · Claude Code</span><span class="skill-row-pct">0%</span></div>
                 <div class="skill-bar-track"><div class="skill-bar-fill"></div></div>
               </div>
             </div>
@@ -2581,20 +2596,20 @@
               </div>
               <div class="project-body">
                 <div class="project-meta">
-                  <span class="project-type">AI Control Room</span>
-                  <span class="project-status">Open Source</span>
+                  <span class="project-type">RL Agent Evaluation</span>
+                  <span class="project-status">Live Platform</span>
                 </div>
-                <h3 class="project-title">ToolChain AI</h3>
-                <p class="project-desc">Multi-agent control room with MCP protocol integration, chat file attachments, LangGraph orchestration, and Stripe billing.</p>
+                <h3 class="project-title">RL-Gym Agent Verification Platform</h3>
+                <p class="project-desc">RL-based evaluation and training platform for AI agents — custom environments, reward modeling, benchmarking, and automated agent evaluation pipelines.</p>
                 <div class="project-tags">
-                  <span class="project-tag">FastAPI</span>
-                  <span class="project-tag">React</span>
-                  <span class="project-tag">LangGraph</span>
-                  <span class="project-tag">Groq</span>
+                  <span class="project-tag">RL-Gym</span>
+                  <span class="project-tag">Meta-OpenEnv</span>
+                  <span class="project-tag">Python</span>
                   <span class="project-tag">MCP</span>
+                  <span class="project-tag">LangGraph</span>
                 </div>
                 <div class="project-footer">
-                  <span class="project-stat"><strong>5</strong> core stacks</span>
+                  <span class="project-stat"><strong>25+</strong> MCP servers built</span>
                   <button type="button" class="project-flip-btn">View Details →</button>
                 </div>
               </div>
@@ -2602,16 +2617,16 @@
             <div class="project-face project-face-back">
               <div class="project-back-head">
                 <span class="project-back-label">Deep Dive</span>
-                <h3 class="project-title gradient-text">ToolChain AI</h3>
+                <h3 class="project-title gradient-text">RL-Gym Platform</h3>
               </div>
               <ul class="project-features">
-                <li>Real-time multi-agent orchestration with LangGraph workflows</li>
-                <li>MCP protocol integration for tool-calling & file attachments</li>
-                <li>SQLite persistence + Stripe webhook billing pipeline</li>
-                <li>Production-ready FastAPI + React full-stack architecture</li>
+                <li>Custom RL environments for rigorous agent decision-making evaluation</li>
+                <li>Reinforcement learning pipelines with reward modeling & performance tracking</li>
+                <li>Multi-agent training loops and automated experimentation infrastructure</li>
+                <li>Built at Turing — collaborated with Meta, Microsoft, OpenAI & Amazon teams</li>
               </ul>
-              <a href="https://github.com/zainchoudhary/mcp_control_room/tree/feat/chat-file-attachments" target="_blank" rel="noopener" class="project-link interactive">
-                View on GitHub
+              <a href="https://rl-gym-advance.turing.com" target="_blank" rel="noopener" class="project-link interactive">
+                View Live Project
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
               </a>
             </div>
@@ -2634,19 +2649,19 @@
               </div>
               <div class="project-body">
                 <div class="project-meta">
-                  <span class="project-type">Smart Productivity</span>
-                  <span class="project-status">Open Source</span>
+                  <span class="project-type">Arabic AI Platform</span>
+                  <span class="project-status">Production</span>
                 </div>
-                <h3 class="project-title">Cortex (TodoApp)</h3>
-                <p class="project-desc">Intelligent todo application with LLM-powered features, OAuth 2.1/PKCE auth, MCP SDK integration, and analytics dashboards.</p>
+                <h3 class="project-title">Uktob.ai (Faheem)</h3>
+                <p class="project-desc">AI-driven platform for high-quality Arabic content generation with the Faheem assistant for task automation via WhatsApp and Chrome extensions.</p>
                 <div class="project-tags">
-                  <span class="project-tag">React</span>
-                  <span class="project-tag">PostgreSQL</span>
-                  <span class="project-tag">Groq LLM</span>
-                  <span class="project-tag">Docker</span>
+                  <span class="project-tag">Django</span>
+                  <span class="project-tag">NLP</span>
+                  <span class="project-tag">Transformers</span>
+                  <span class="project-tag">WhatsApp API</span>
                 </div>
                 <div class="project-footer">
-                  <span class="project-stat"><strong>4</strong> core stacks</span>
+                  <span class="project-stat"><strong>3</strong> content modalities</span>
                   <button type="button" class="project-flip-btn">View Details →</button>
                 </div>
               </div>
@@ -2654,16 +2669,16 @@
             <div class="project-face project-face-back">
               <div class="project-back-head">
                 <span class="project-back-label">Deep Dive</span>
-                <h3 class="project-title gradient-text">Cortex</h3>
+                <h3 class="project-title gradient-text">Uktob.ai</h3>
               </div>
               <ul class="project-features">
-                <li>FastAPI backend with Neon PostgreSQL & Alembic migrations</li>
-                <li>JWT + OAuth 2.1/PKCE authentication flows</li>
-                <li>Recharts analytics dashboards & Groq LLM features</li>
-                <li>MCP SDK over SSE/stdio for AI agent connectivity</li>
+                <li>Advanced NLP and Transformer architectures for Arabic content</li>
+                <li>Faheem AI assistant with WhatsApp & Chrome extension integrations</li>
+                <li>Multi-modal content generation: text, images & structured documents</li>
+                <li>Built at Nuclieos — deployed on AWS, GCP & Kubernetes</li>
               </ul>
-              <a href="https://github.com/zainchoudhary/Todo/tree/email" target="_blank" rel="noopener" class="project-link interactive">
-                View on GitHub
+              <a href="https://teammates.ai/" target="_blank" rel="noopener" class="project-link interactive">
+                View Live Project
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
               </a>
             </div>
@@ -2679,26 +2694,26 @@
                 <div class="project-grid-bg"></div>
                 <div class="project-visual-glow"></div>
                 <span class="project-index">03</span>
-                <span class="project-badge">MCP Server</span>
+                <span class="project-badge">AI Recruitment</span>
                 <div class="project-icon">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
                 </div>
               </div>
               <div class="project-body">
                 <div class="project-meta">
-                  <span class="project-type">Email Integration</span>
-                  <span class="project-status">Open Source</span>
+                  <span class="project-type">HR Tech / AI</span>
+                  <span class="project-status">Production</span>
                 </div>
-                <h3 class="project-title">Gmail MCP Server</h3>
-                <p class="project-desc">Multi-user MCP server for Gmail with OAuth 2.0, 15 tools, SSE transport, and per-user token management.</p>
+                <h3 class="project-title">Kiru.ai</h3>
+                <p class="project-desc">AI-powered recruitment platform for intelligent candidate scoring, automated resume parsing, and simplified job posting workflows.</p>
                 <div class="project-tags">
-                  <span class="project-tag">Python</span>
-                  <span class="project-tag">FastMCP</span>
-                  <span class="project-tag">Gmail API</span>
-                  <span class="project-tag">OAuth 2.0</span>
+                  <span class="project-tag">OpenAI</span>
+                  <span class="project-tag">Django Channels</span>
+                  <span class="project-tag">WebSocket</span>
+                  <span class="project-tag">PostgreSQL</span>
                 </div>
                 <div class="project-footer">
-                  <span class="project-stat"><strong>15</strong> Gmail tools</span>
+                  <span class="project-stat"><strong>Real-time</strong> candidate matching</span>
                   <button type="button" class="project-flip-btn">View Details →</button>
                 </div>
               </div>
@@ -2706,18 +2721,477 @@
             <div class="project-face project-face-back">
               <div class="project-back-head">
                 <span class="project-back-label">Deep Dive</span>
-                <h3 class="project-title gradient-text">Gmail MCP Server</h3>
+                <h3 class="project-title gradient-text">Kiru.ai</h3>
               </div>
               <ul class="project-features">
-                <li>Anthropic-standard MCP with multi-user OAuth flows</li>
-                <li>15 Gmail tools: search, send, reply, labels, drafts</li>
-                <li>SSE transport via Starlette/Uvicorn</li>
-                <li>Self-contained per-user token refresh management</li>
+                <li>OpenAI assistants with advanced prompt engineering for recruitment</li>
+                <li>Real-time interactions via WebSocket and Django Channels</li>
+                <li>Intelligent candidate matching & automated resume parsing</li>
+                <li>Spearheaded at Nuclieos — end-to-end AI recruitment pipeline</li>
               </ul>
-              <a href="https://github.com/zainchoudhary/gmail_mcp_server" target="_blank" rel="noopener" class="project-link interactive">
-                View on GitHub
+              <a href="https://kiru.ai/" target="_blank" rel="noopener" class="project-link interactive">
+                View Live Project
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
               </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card-wrap interactive" data-accent="violet">
+          <div class="project-card" data-tilt>
+            <div class="project-face project-face-front">
+              <div class="project-shine"></div>
+              <div class="project-visual">
+                <div class="project-mesh"></div>
+                <div class="project-grid-bg"></div>
+                <div class="project-visual-glow"></div>
+                <span class="project-index">04</span>
+                <span class="project-badge">MCP Platform</span>
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-type">Enterprise AI</span>
+                  <span class="project-status">Turing</span>
+                </div>
+                <h3 class="project-title">MCP Servers Platform</h3>
+                <p class="project-desc">25+ Model Context Protocol servers enabling secure tool-calling, structured LLM-agent interactions, and multi-agent orchestration for enterprise AI systems.</p>
+                <div class="project-tags">
+                  <span class="project-tag">MCP</span>
+                  <span class="project-tag">LangGraph</span>
+                  <span class="project-tag">Tool-Calling</span>
+                  <span class="project-tag">Multi-Agent</span>
+                </div>
+                <div class="project-footer">
+                  <span class="project-stat"><strong>25+</strong> MCP servers</span>
+                  <button type="button" class="project-flip-btn">View Details →</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-face project-face-back">
+              <div class="project-back-head">
+                <span class="project-back-label">Deep Dive</span>
+                <h3 class="project-title gradient-text">MCP Servers Platform</h3>
+              </div>
+              <ul class="project-features">
+                <li>Secure tool-calling and structured interaction between LLM agents and external systems</li>
+                <li>Scalable backend services and orchestration for multi-agent workflows</li>
+                <li>Complex tool integrations with dynamic function execution and API connectivity</li>
+                <li>Delivered at Turing — collaborated with Meta, Microsoft, OpenAI & Amazon</li>
+              </ul>
+              <a href="https://rl-gym-advance.turing.com" target="_blank" rel="noopener" class="project-link interactive">
+                View Turing Platform
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card-wrap interactive" data-accent="cyan">
+          <div class="project-card" data-tilt>
+            <div class="project-face project-face-front">
+              <div class="project-shine"></div>
+              <div class="project-visual">
+                <div class="project-mesh"></div>
+                <div class="project-grid-bg"></div>
+                <div class="project-visual-glow"></div>
+                <span class="project-index">05</span>
+                <span class="project-badge">FinTech</span>
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-type">Loan Management</span>
+                  <span class="project-status">Production</span>
+                </div>
+                <h3 class="project-title">CDF Loan Tracking System</h3>
+                <p class="project-desc">Full-cycle loan lifecycle platform for Cultural Development Fund, Saudi Arabia — RBAC, IFRS-9 ECL, amortization, delinquency tracking & dashboards.</p>
+                <div class="project-tags">
+                  <span class="project-tag">Django</span>
+                  <span class="project-tag">RBAC</span>
+                  <span class="project-tag">IFRS-9</span>
+                  <span class="project-tag">FinTech</span>
+                </div>
+                <div class="project-footer">
+                  <span class="project-stat"><strong>EY</strong> · Saudi Arabia</span>
+                  <button type="button" class="project-flip-btn">View Details →</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-face project-face-back">
+              <div class="project-back-head">
+                <span class="project-back-label">Deep Dive</span>
+                <h3 class="project-title gradient-text">CDF Loan System</h3>
+              </div>
+              <ul class="project-features">
+                <li>Role-Based Access Control, audit logging, and loan amortization schedules</li>
+                <li>IFRS-9 compliant Expected Credit Loss (ECL) calculations</li>
+                <li>Dashboards for origination, approval, disbursement & repayment</li>
+                <li>Delinquency tracking and financial compliance features</li>
+              </ul>
+              <a href="https://cdf.gov.sa/en" target="_blank" rel="noopener" class="project-link interactive">
+                View Live Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card-wrap interactive" data-accent="indigo">
+          <div class="project-card" data-tilt>
+            <div class="project-face project-face-front">
+              <div class="project-shine"></div>
+              <div class="project-visual">
+                <div class="project-mesh"></div>
+                <div class="project-grid-bg"></div>
+                <div class="project-visual-glow"></div>
+                <span class="project-index">06</span>
+                <span class="project-badge">Payments</span>
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><path d="M1 10h22"/></svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-type">Financial Systems</span>
+                  <span class="project-status">EY · KSA</span>
+                </div>
+                <h3 class="project-title">LMS Payments KSA — SARIE</h3>
+                <p class="project-desc">Loan disbursement and repayment system integrated with SARIE payment infrastructure — secure transactions, gateway integrations, and automated reconciliation.</p>
+                <div class="project-tags">
+                  <span class="project-tag">SARIE</span>
+                  <span class="project-tag">Payments</span>
+                  <span class="project-tag">Reconciliation</span>
+                  <span class="project-tag">Notifications</span>
+                </div>
+                <div class="project-footer">
+                  <span class="project-stat"><strong>Real-time</strong> payment tracking</span>
+                  <button type="button" class="project-flip-btn">View Details →</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-face project-face-back">
+              <div class="project-back-head">
+                <span class="project-back-label">Deep Dive</span>
+                <h3 class="project-title gradient-text">LMS Payments KSA</h3>
+              </div>
+              <ul class="project-features">
+                <li>SARIE payment infrastructure integration for loan disbursement & repayment</li>
+                <li>Secure financial transaction workflows and payment gateway integrations</li>
+                <li>Automated reconciliation processes for financial accuracy</li>
+                <li>Real-time payment status tracking and notification systems</li>
+              </ul>
+              <span class="project-link">EY · Financial Systems · Saudi Arabia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card-wrap interactive" data-accent="violet">
+          <div class="project-card" data-tilt>
+            <div class="project-face project-face-front">
+              <div class="project-shine"></div>
+              <div class="project-visual">
+                <div class="project-mesh"></div>
+                <div class="project-grid-bg"></div>
+                <div class="project-visual-glow"></div>
+                <span class="project-index">07</span>
+                <span class="project-badge">ML / HR</span>
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-type">Talent Intelligence</span>
+                  <span class="project-status">Production</span>
+                </div>
+                <h3 class="project-title">Veroskills-ML</h3>
+                <p class="project-desc">GitHub repository scraping with Selenium & GraphQL. Custom Spacy NER models trained on 2400+ resumes for skill rating and automated candidate ranking.</p>
+                <div class="project-tags">
+                  <span class="project-tag">Spacy NER</span>
+                  <span class="project-tag">Selenium</span>
+                  <span class="project-tag">GraphQL</span>
+                  <span class="project-tag">ML</span>
+                </div>
+                <div class="project-footer">
+                  <span class="project-stat"><strong>2400+</strong> resumes trained</span>
+                  <button type="button" class="project-flip-btn">View Details →</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-face project-face-back">
+              <div class="project-back-head">
+                <span class="project-back-label">Deep Dive</span>
+                <h3 class="project-title gradient-text">Veroskills-ML</h3>
+              </div>
+              <ul class="project-features">
+                <li>Scraped GitHub repositories to identify candidate specializations</li>
+                <li>Custom NER models with Spacy on 2400+ resumes</li>
+                <li>Automated candidate ranking and skill extraction pipelines</li>
+                <li>Built at PureLogics — production ML recruitment intelligence</li>
+              </ul>
+              <a href="https://www.veroskills.com/" target="_blank" rel="noopener" class="project-link interactive">
+                View Live Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card-wrap interactive" data-accent="cyan">
+          <div class="project-card" data-tilt>
+            <div class="project-face project-face-front">
+              <div class="project-shine"></div>
+              <div class="project-visual">
+                <div class="project-mesh"></div>
+                <div class="project-grid-bg"></div>
+                <div class="project-visual-glow"></div>
+                <span class="project-index">08</span>
+                <span class="project-badge">SaaS</span>
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-type">Email AI</span>
+                  <span class="project-status">Production</span>
+                </div>
+                <h3 class="project-title">ClosedWon</h3>
+                <p class="project-desc">GPT-3 powered email generation web tool with Django/DRF, Stripe subscription management, payment processing, and API rate limiting.</p>
+                <div class="project-tags">
+                  <span class="project-tag">GPT-3</span>
+                  <span class="project-tag">Django</span>
+                  <span class="project-tag">Stripe</span>
+                  <span class="project-tag">DRF</span>
+                </div>
+                <div class="project-footer">
+                  <span class="project-stat"><strong>SaaS</strong> subscription model</span>
+                  <button type="button" class="project-flip-btn">View Details →</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-face project-face-back">
+              <div class="project-back-head">
+                <span class="project-back-label">Deep Dive</span>
+                <h3 class="project-title gradient-text">ClosedWon</h3>
+              </div>
+              <ul class="project-features">
+                <li>AI email generation using GPT-3 with Django REST Framework backend</li>
+                <li>Stripe integration for subscription management and payments</li>
+                <li>API rate limiting and secure payment processing workflows</li>
+                <li>Built at PureLogics — full-stack SaaS product</li>
+              </ul>
+              <a href="https://closedwon.us/" target="_blank" rel="noopener" class="project-link interactive">
+                View Live Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card-wrap interactive" data-accent="indigo">
+          <div class="project-card" data-tilt>
+            <div class="project-face project-face-front">
+              <div class="project-shine"></div>
+              <div class="project-visual">
+                <div class="project-mesh"></div>
+                <div class="project-grid-bg"></div>
+                <div class="project-visual-glow"></div>
+                <span class="project-index">09</span>
+                <span class="project-badge">Lead Gen</span>
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-type">Sales & Marketing</span>
+                  <span class="project-status">Production</span>
+                </div>
+                <h3 class="project-title">Intentium</h3>
+                <p class="project-desc">Lead generation service bridging sales and marketing with social impact — NLP intent analysis, Redis caching, and Celery async processing.</p>
+                <div class="project-tags">
+                  <span class="project-tag">NLP</span>
+                  <span class="project-tag">Redis</span>
+                  <span class="project-tag">Celery</span>
+                  <span class="project-tag">Intent Analysis</span>
+                </div>
+                <div class="project-footer">
+                  <span class="project-stat"><strong>Async</strong> task pipelines</span>
+                  <button type="button" class="project-flip-btn">View Details →</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-face project-face-back">
+              <div class="project-back-head">
+                <span class="project-back-label">Deep Dive</span>
+                <h3 class="project-title gradient-text">Intentium</h3>
+              </div>
+              <ul class="project-features">
+                <li>Lead generation bridging sales and marketing with social impact</li>
+                <li>NLP-powered intent analysis for prospect qualification</li>
+                <li>Redis caching layer and Celery for async task processing</li>
+                <li>Built at PureLogics — scalable lead intelligence platform</li>
+              </ul>
+              <a href="https://intentium.dev/" target="_blank" rel="noopener" class="project-link interactive">
+                View Live Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card-wrap interactive" data-accent="violet">
+          <div class="project-card" data-tilt>
+            <div class="project-face project-face-front">
+              <div class="project-shine"></div>
+              <div class="project-visual">
+                <div class="project-mesh"></div>
+                <div class="project-grid-bg"></div>
+                <div class="project-visual-glow"></div>
+                <span class="project-index">10</span>
+                <span class="project-badge">HealthTech</span>
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-type">Veterinary AI</span>
+                  <span class="project-status">Production</span>
+                </div>
+                <h3 class="project-title">Transfur.vet</h3>
+                <p class="project-desc">Veterinary application parsing medical history PDFs to extract intent data using ML and NLP — automated document processing pipelines.</p>
+                <div class="project-tags">
+                  <span class="project-tag">NLP</span>
+                  <span class="project-tag">ML</span>
+                  <span class="project-tag">PDF Parsing</span>
+                  <span class="project-tag">Django</span>
+                </div>
+                <div class="project-footer">
+                  <span class="project-stat"><strong>Automated</strong> data extraction</span>
+                  <button type="button" class="project-flip-btn">View Details →</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-face project-face-back">
+              <div class="project-back-head">
+                <span class="project-back-label">Deep Dive</span>
+                <h3 class="project-title gradient-text">Transfur.vet</h3>
+              </div>
+              <ul class="project-features">
+                <li>Medical history PDF parsing for veterinary intent data extraction</li>
+                <li>ML and NLP pipelines for structured data extraction</li>
+                <li>Automated document processing workflows</li>
+                <li>Built at PureLogics — healthcare document intelligence</li>
+              </ul>
+              <a href="https://www.transfur.vet/" target="_blank" rel="noopener" class="project-link interactive">
+                View Live Project
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7V17"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card-wrap interactive" data-accent="cyan">
+          <div class="project-card" data-tilt>
+            <div class="project-face project-face-front">
+              <div class="project-shine"></div>
+              <div class="project-visual">
+                <div class="project-mesh"></div>
+                <div class="project-grid-bg"></div>
+                <div class="project-visual-glow"></div>
+                <span class="project-index">11</span>
+                <span class="project-badge">Enterprise</span>
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-type">Management System</span>
+                  <span class="project-status">Self-Employed</span>
+                </div>
+                <h3 class="project-title">SoftSolutions Management System</h3>
+                <p class="project-desc">Full-stack company management platform — 15+ role-based dashboards, RBAC, ZKTeco K77 biometric attendance, employee & project tracking.</p>
+                <div class="project-tags">
+                  <span class="project-tag">Django</span>
+                  <span class="project-tag">RBAC</span>
+                  <span class="project-tag">ZKTeco</span>
+                  <span class="project-tag">Biometric</span>
+                </div>
+                <div class="project-footer">
+                  <span class="project-stat"><strong>15+</strong> dashboards</span>
+                  <button type="button" class="project-flip-btn">View Details →</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-face project-face-back">
+              <div class="project-back-head">
+                <span class="project-back-label">Deep Dive</span>
+                <h3 class="project-title gradient-text">SoftSolutions</h3>
+              </div>
+              <ul class="project-features">
+                <li>15+ role-based dashboards with permission-based access control</li>
+                <li>ZKTeco K77 biometric device integration for real-time attendance</li>
+                <li>Employee data, WFH operations, and project tracking</li>
+                <li>Internal workflow automation for SMB enterprise management</li>
+              </ul>
+              <span class="project-link">Self-Employed · Django Enterprise Platform</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card-wrap interactive" data-accent="indigo">
+          <div class="project-card" data-tilt>
+            <div class="project-face project-face-front">
+              <div class="project-shine"></div>
+              <div class="project-visual">
+                <div class="project-mesh"></div>
+                <div class="project-grid-bg"></div>
+                <div class="project-visual-glow"></div>
+                <span class="project-index">12</span>
+                <span class="project-badge">Computer Vision</span>
+                <div class="project-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-meta">
+                  <span class="project-type">Biometric AI</span>
+                  <span class="project-status">Self-Employed</span>
+                </div>
+                <h3 class="project-title">Face Recognition Attendance</h3>
+                <p class="project-desc">Real-time face recognition attendance with OpenCV, Django REST Framework, AWS S3 datasets, anti-spoofing & liveness detection.</p>
+                <div class="project-tags">
+                  <span class="project-tag">OpenCV</span>
+                  <span class="project-tag">DRF</span>
+                  <span class="project-tag">AWS S3</span>
+                  <span class="project-tag">MySQL</span>
+                </div>
+                <div class="project-footer">
+                  <span class="project-stat"><strong>Real-time</strong> recognition</span>
+                  <button type="button" class="project-flip-btn">View Details →</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-face project-face-back">
+              <div class="project-back-head">
+                <span class="project-back-label">Deep Dive</span>
+                <h3 class="project-title gradient-text">Face Recognition</h3>
+              </div>
+              <ul class="project-features">
+                <li>Real-time face recognition with OpenCV and Django REST Framework</li>
+                <li>Facial dataset pipelines mapped to unique UUID identifiers</li>
+                <li>Image datasets stored in AWS S3 with MySQL authentication</li>
+                <li>Anti-spoofing measures and liveness detection for security</li>
+              </ul>
+              <span class="project-link">Self-Employed · OpenCV & AWS S3</span>
             </div>
           </div>
         </div>
@@ -2734,18 +3208,58 @@
         <div class="exp-card">
           <div class="exp-card-glow"></div>
           <div class="exp-card-top">
-            <div class="exp-logo">N</div>
+            <div class="exp-logo">EY</div>
             <span class="exp-badge">Current</span>
           </div>
-          <span class="exp-date">Sep 2025 — Present</span>
-          <h3 class="exp-role">AI Intern</h3>
-          <p class="exp-org">Nuclieos · Lahore, Pakistan</p>
-          <p class="exp-desc">Building AI agents, MCP integrations, LangGraph workflows, and production-ready intelligent systems for real-world deployment.</p>
+          <span class="exp-date">May 2025 — Present</span>
+          <h3 class="exp-role">AI & Risk Manager</h3>
+          <p class="exp-org">EY (Ernst & Young) · Lahore, Pakistan</p>
+          <p class="exp-desc">AI-powered backend systems with LLMs for document processing and conversational agents. LangChain/LangGraph pipelines for financial parsing, compliance validation, and summarization. RAG with Pinecone, Weaviate & Qdrant. CrewAI multi-agent frameworks for document classification, financial analysis, and data validation. Semantic search on invoices, balance sheets, ESG reports, and legal contracts. Built CDF Loan Tracking System (cdf.gov.sa) with RBAC, IFRS-9 ECL, amortization & delinquency tracking. LMS Payments KSA with SARIE integration, payment gateways, and automated reconciliation.</p>
           <div class="exp-tags">
-            <span class="exp-tag">AI Agents</span>
-            <span class="exp-tag">MCP</span>
             <span class="exp-tag">LangGraph</span>
             <span class="exp-tag">RAG</span>
+            <span class="exp-tag">CrewAI</span>
+            <span class="exp-tag">CDF · SARIE</span>
+          </div>
+          <div class="exp-duration">
+            <span class="exp-duration-label">Duration</span>
+            <div class="exp-bar"><div class="exp-bar-fill" data-width="75"></div></div>
+          </div>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card-glow"></div>
+          <div class="exp-card-top">
+            <div class="exp-logo">T</div>
+          </div>
+          <span class="exp-date">Nov 2024 — Mar 2026</span>
+          <h3 class="exp-role">Senior AI Engineer</h3>
+          <p class="exp-org">Turing · Remote / United States</p>
+          <p class="exp-desc">Engineered 25+ MCP servers for secure tool-calling and LLM orchestration. Built RL-Gym Agent Verification Platform (rl-gym-advance.turing.com) with custom environments, reward modeling, and benchmarking. Complete Agents Evaluation Platform assessing reasoning, latency, tool-usage accuracy, safety, and task completion. RL training with Meta-OpenEnv — policy gradients, reward shaping, multi-agent consistency. Collaborated with Meta, Microsoft, OpenAI & Amazon engineering teams.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">MCP</span>
+            <span class="exp-tag">RL-Gym</span>
+            <span class="exp-tag">Meta-OpenEnv</span>
+            <span class="exp-tag">Agent Evaluation</span>
+          </div>
+          <div class="exp-duration">
+            <span class="exp-duration-label">Duration</span>
+            <div class="exp-bar"><div class="exp-bar-fill" data-width="90"></div></div>
+          </div>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card-glow"></div>
+          <div class="exp-card-top">
+            <div class="exp-logo">LE</div>
+          </div>
+          <span class="exp-date">Feb 2023 — Feb 2025</span>
+          <h3 class="exp-role">Senior Software Engineer</h3>
+          <p class="exp-org">Leading Employers · Germany (Remote)</p>
+          <p class="exp-desc">Led codebase development, server infrastructure, and QA across multiple projects. Managed Azure cloud environments for enterprise scalability. Built and deployed web scrapers for Glassdoor, Indeed, Facebook, and Instagram. Designed application architecture driving efficiency and innovation.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">Azure</span>
+            <span class="exp-tag">Web Scraping</span>
+            <span class="exp-tag">Architecture</span>
+            <span class="exp-tag">QA</span>
           </div>
           <div class="exp-duration">
             <span class="exp-duration-label">Duration</span>
@@ -2755,16 +3269,77 @@
         <div class="exp-card">
           <div class="exp-card-glow"></div>
           <div class="exp-card-top">
-            <div class="exp-logo">AV</div>
+            <div class="exp-logo">N</div>
           </div>
-          <span class="exp-date">Apr 2025 — Sep 2025</span>
-          <h3 class="exp-role">Python Intern</h3>
-          <p class="exp-org">AI VISION · Lahore, Pakistan</p>
-          <p class="exp-desc">Developed Python applications, explored ML pipelines, and contributed to AI-powered solutions with focus on backend architecture.</p>
+          <span class="exp-date">Oct 2023 — May 2025</span>
+          <h3 class="exp-role">Senior Software Engineer</h3>
+          <p class="exp-org">Nuclieos · Lahore, Pakistan</p>
+          <p class="exp-desc">AI systems with LLMs, LangChain & LangGraph for workflow automation and RAG pipelines. Vector databases for semantic search and document similarity. REST APIs with Django REST Framework on AWS, GCP & Kubernetes. Key projects: Uktob.ai (teammates.ai) — Arabic NLP, Faheem assistant, multi-modal content. Kiru.ai — AI recruitment, OpenAI assistants, Django Channels, resume parsing.</p>
           <div class="exp-tags">
-            <span class="exp-tag">Python</span>
-            <span class="exp-tag">Machine Learning</span>
-            <span class="exp-tag">FastAPI</span>
+            <span class="exp-tag">LangChain</span>
+            <span class="exp-tag">Uktob.ai</span>
+            <span class="exp-tag">Kiru.ai</span>
+            <span class="exp-tag">Kubernetes</span>
+          </div>
+          <div class="exp-duration">
+            <span class="exp-duration-label">Duration</span>
+            <div class="exp-bar"><div class="exp-bar-fill" data-width="80"></div></div>
+          </div>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card-glow"></div>
+          <div class="exp-card-top">
+            <div class="exp-logo">PL</div>
+          </div>
+          <span class="exp-date">Nov 2021 — Oct 2023</span>
+          <h3 class="exp-role">Software Engineer — Python Developer</h3>
+          <p class="exp-org">PureLogics LLC · Lahore, Pakistan</p>
+          <p class="exp-desc">AI-powered applications with Django, Flask, and ML frameworks. Custom NLP models and web scraping pipelines. Veroskills-ML — GitHub scraping, Spacy NER on 2400+ resumes. ClosedWon — GPT-3 email tool with Stripe. Intentium — lead generation with NLP, Redis & Celery. Transfur.vet — veterinary PDF parsing with ML/NLP.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">Django</span>
+            <span class="exp-tag">Spacy NER</span>
+            <span class="exp-tag">GPT-3</span>
+            <span class="exp-tag">Stripe</span>
+          </div>
+          <div class="exp-duration">
+            <span class="exp-duration-label">Duration</span>
+            <div class="exp-bar"><div class="exp-bar-fill" data-width="88"></div></div>
+          </div>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card-glow"></div>
+          <div class="exp-card-top">
+            <div class="exp-logo">SL</div>
+          </div>
+          <span class="exp-date">Aug 2021 — Oct 2021</span>
+          <h3 class="exp-role">Data Analytics & BI Consultant (Junior)</h3>
+          <p class="exp-org">Systems Limited · Lahore, Pakistan</p>
+          <p class="exp-desc">Microsoft PowerBI dashboards with DAX for Superstore data analysis. Amazon Sales Data Analysis with Tableau — data collection, SSIS cleaning, and MySQL data warehouse creation.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">Power BI</span>
+            <span class="exp-tag">Tableau</span>
+            <span class="exp-tag">SSIS</span>
+            <span class="exp-tag">DAX</span>
+          </div>
+          <div class="exp-duration">
+            <span class="exp-duration-label">Duration</span>
+            <div class="exp-bar"><div class="exp-bar-fill" data-width="35"></div></div>
+          </div>
+        </div>
+        <div class="exp-card">
+          <div class="exp-card-glow"></div>
+          <div class="exp-card-top">
+            <div class="exp-logo">SE</div>
+          </div>
+          <span class="exp-date">Jul 2020 — Aug 2021</span>
+          <h3 class="exp-role">Python Developer (Self-Employed)</h3>
+          <p class="exp-org">Self-Employed · Lahore, Pakistan</p>
+          <p class="exp-desc">Full-stack web applications for SMBs. Django enterprise systems, real-time facial recognition, and biometric integrations. SoftSolutions Management System — 15+ RBAC dashboards, ZKTeco K77 biometric attendance. Face Recognition Attendance System — OpenCV, DRF, AWS S3, anti-spoofing & liveness detection.</p>
+          <div class="exp-tags">
+            <span class="exp-tag">Django</span>
+            <span class="exp-tag">OpenCV</span>
+            <span class="exp-tag">ZKTeco</span>
+            <span class="exp-tag">AWS S3</span>
           </div>
           <div class="exp-duration">
             <span class="exp-duration-label">Duration</span>
@@ -2791,9 +3366,9 @@
           </div>
           <div class="edu-card">
             <span class="edu-level">Bachelor's Degree</span>
-            <h3 class="edu-degree">Bachelor of Science in Computer Science</h3>
-            <p class="edu-school">Institute of Management Sciences (Pak-Aims)</p>
-            <span class="edu-year"><span class="edu-year-dot"></span>Nov 2022 — Nov 2026</span>
+            <h3 class="edu-degree">Bachelor of Computer Science (BSCS)</h3>
+            <p class="edu-school">Superior University · Lahore, Pakistan</p>
+            <span class="edu-year"><span class="edu-year-dot"></span>2018 — 2022</span>
           </div>
         </div>
 
@@ -2805,9 +3380,9 @@
           </div>
           <div class="edu-card">
             <span class="edu-level">Intermediate</span>
-            <h3 class="edu-degree">ICS Physics</h3>
+            <h3 class="edu-degree">Intermediate (ICS — Physics)</h3>
             <p class="edu-school">Govt. College of Science · Lahore</p>
-            <span class="edu-year"><span class="edu-year-dot"></span>Sep 2020 — Sep 2022</span>
+            <span class="edu-year"><span class="edu-year-dot"></span>2018</span>
           </div>
         </div>
 
@@ -2819,35 +3394,101 @@
           </div>
           <div class="edu-card">
             <span class="edu-level">Matriculation</span>
-            <h3 class="edu-degree">Computer Science</h3>
+            <h3 class="edu-degree">Matriculation (Science)</h3>
             <p class="edu-school">Govt. Central Model School · Lahore</p>
-            <span class="edu-year"><span class="edu-year-dot"></span>Apr 2018 — Jun 2020</span>
+            <span class="edu-year"><span class="edu-year-dot"></span>2016</span>
+          </div>
+        </div>
+
+        <div class="edu-step" data-level="course">
+          <div class="edu-node">
+            <div class="edu-node-ring">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+            </div>
+          </div>
+          <div class="edu-card">
+            <span class="edu-level">Short Course</span>
+            <h3 class="edu-degree">Graphic Designing</h3>
+            <p class="edu-school">Peak Solution College · Lahore, Pakistan</p>
+            <span class="edu-year"><span class="edu-year-dot"></span>2018</span>
+          </div>
+        </div>
+
+        <div class="edu-step" data-level="course">
+          <div class="edu-node">
+            <div class="edu-node-ring">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+            </div>
+          </div>
+          <div class="edu-card">
+            <span class="edu-level">Short Course</span>
+            <h3 class="edu-degree">Logic Building & Programming (C++)</h3>
+            <p class="edu-school">Peak Solution College · Lahore, Pakistan</p>
+            <span class="edu-year"><span class="edu-year-dot"></span>2016</span>
+          </div>
+        </div>
+
+        <div class="edu-step" data-level="cert">
+          <div class="edu-node">
+            <div class="edu-node-ring">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15l-3-3h6l-3 3zM12 2l8 4v6c0 5.25-3.5 10-8 12-4.5-2-8-6.75-8-12V6l8-4z"/></svg>
+            </div>
+          </div>
+          <div class="edu-card">
+            <span class="edu-level">Certification</span>
+            <h3 class="edu-degree">The Complete Agentic AI Engineering Course</h3>
+            <p class="edu-school">Udemy · 2025</p>
+            <span class="edu-year"><span class="edu-year-dot"></span><a href="https://www.udemy.com/certificate/UC-5151b1f5-08aa-47b8-88e8-5f454435215a/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">View Certificate →</a></span>
+          </div>
+        </div>
+
+        <div class="edu-step" data-level="cert">
+          <div class="edu-node">
+            <div class="edu-node-ring">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 15l-3-3h6l-3 3zM12 2l8 4v6c0 5.25-3.5 10-8 12-4.5-2-8-6.75-8-12V6l8-4z"/></svg>
+            </div>
+          </div>
+          <div class="edu-card">
+            <span class="edu-level">Certification</span>
+            <h3 class="edu-degree">Data Science A-Z: Hands-On Exercises & ChatGPT Prize</h3>
+            <p class="edu-school">Udemy · 2025</p>
+            <span class="edu-year"><span class="edu-year-dot"></span><a href="https://www.udemy.com/certificate/UC-4a966624-ae57-4dc7-91be-73d3149f6488/" target="_blank" rel="noopener" style="color:inherit;text-decoration:none;">View Certificate →</a></span>
           </div>
         </div>
       </div>
       </div>
     </section>
 
-    <!-- TESTIMONIALS -->
+    <!-- ACHIEVEMENTS -->
     <section id="testimonials" class="section-morph">
-      <span class="section-label">06 — Testimonials</span>
-      <h2 class="section-title">What People Say</h2>
+      <span class="section-label">06 — Achievements</span>
+      <h2 class="section-title">Awards & Recognition</h2>
       <div class="testimonial-container" id="testimonial-container">
         <div class="testimonial-quote active" data-index="0">
-          "Zain's ability to architect MCP-integrated AI systems is exceptional. He delivered production-ready agent workflows ahead of schedule."
-          <span class="testimonial-author">— Engineering Lead, Nuclieos</span>
+          "Star of the Month (SOM) — PureLogics — 2022. Recognized for outstanding AI product delivery, technical leadership, and cross-functional collaboration."
+          <span class="testimonial-author">— PureLogics LLC</span>
         </div>
         <div class="testimonial-quote" data-index="1">
-          "His RAG pipeline implementation transformed our data retrieval accuracy. A rare blend of theoretical knowledge and practical execution."
-          <span class="testimonial-author">— Senior Developer, AI VISION</span>
+          "Appreciation Letter — Systems Limited — 2021. Formal recognition for exceptional software engineering performance and technical excellence in data analytics."
+          <span class="testimonial-author">— Systems Limited</span>
         </div>
         <div class="testimonial-quote" data-index="2">
-          "From FastAPI backends to LangGraph orchestration — Zain builds end-to-end AI products with remarkable attention to system design."
-          <span class="testimonial-author">— Project Mentor, Pak-Aims</span>
+          "Scholarship due to GPA Maintenance — Superior University — 2018–2022. Awarded for sustained academic excellence throughout BSCS program."
+          <span class="testimonial-author">— Superior University</span>
+        </div>
+        <div class="testimonial-quote" data-index="3">
+          "The Complete Agentic AI Engineering Course (2025) — Udemy certification in autonomous agents, multi-agent systems, and production AI engineering."
+          <span class="testimonial-author">— Udemy · 2025</span>
+        </div>
+        <div class="testimonial-quote" data-index="4">
+          "Data Science A-Z: Hands-On Exercises & ChatGPT Prize (2025) — Comprehensive data science certification with practical ML and analytics workflows."
+          <span class="testimonial-author">— Udemy · 2025</span>
         </div>
       </div>
       <div class="testimonial-dots" id="testimonial-dots">
         <div class="testimonial-dot active"></div>
+        <div class="testimonial-dot"></div>
+        <div class="testimonial-dot"></div>
         <div class="testimonial-dot"></div>
         <div class="testimonial-dot"></div>
       </div>
@@ -2863,32 +3504,32 @@
           <div class="contact-panel">
             <div class="contact-profile">
               <div class="contact-photo-ring">
-                <img src="photo.png" alt="Zain Abbas Ashraf Chodhary" width="176" height="176" loading="lazy"/>
+                <img src="photo.png?v=1" alt="Ali Zar Chaudhry" width="176" height="176" loading="lazy" decoding="async"/>
               </div>
               <div class="contact-profile-info">
                 <span class="contact-status"><span class="status-dot"></span> Open to opportunities</span>
-                <h3>Zain Abbas Ashraf Chodhary</h3>
-                <p>AI/ML Engineer · Lahore, Pakistan</p>
+                <h3>Ali Zar Chaudhry</h3>
+                <p>Senior AI Engineer · AI & Risk Manager @ EY</p>
               </div>
             </div>
 
             <div class="contact-channels">
-              <a href="mailto:contactzainch@gmail.com" class="contact-channel interactive">
+              <a href="mailto:alizarchoudhary@gmail.com" class="contact-channel interactive">
                 <span class="channel-icon">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
                 </span>
                 <div class="channel-body">
                   <span class="channel-label">Email</span>
-                  <span class="channel-value">contactzainch@gmail.com</span>
+                  <span class="channel-value">alizarchoudhary@gmail.com</span>
                 </div>
               </a>
-              <a href="tel:+923248846898" class="contact-channel interactive">
+              <a href="tel:+923080496916" class="contact-channel interactive">
                 <span class="channel-icon">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
                 </span>
                 <div class="channel-body">
                   <span class="channel-label">Phone</span>
-                  <span class="channel-value">+92 324 8846898</span>
+                  <span class="channel-value">+92 308 0496916</span>
                 </div>
               </a>
               <div class="contact-channel">
@@ -2903,13 +3544,17 @@
             </div>
 
             <div class="contact-social-row">
-              <a href="https://linkedin.com/in/zain-chodhary-39968a34a" target="_blank" rel="noopener" class="social-link interactive" aria-label="LinkedIn">
+              <a href="https://linkedin.com/in/ali-zar-chaudhry-853413215" target="_blank" rel="noopener" class="social-link interactive" aria-label="LinkedIn">
                 <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 114.126 0 2.063 2.063 0 01-2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
                 LinkedIn
               </a>
-              <a href="https://github.com/zainchoudhary" target="_blank" rel="noopener" class="social-link interactive" aria-label="GitHub">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                GitHub
+              <a href="https://www.udemy.com/certificate/UC-5151b1f5-08aa-47b8-88e8-5f454435215a/" target="_blank" rel="noopener" class="social-link interactive" aria-label="Agentic AI Certificate">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-2.5 16.5v-9l7 4.5-7 4.5z"/></svg>
+                Agentic AI
+              </a>
+              <a href="https://www.udemy.com/certificate/UC-4a966624-ae57-4dc7-91be-73d3149f6488/" target="_blank" rel="noopener" class="social-link interactive" aria-label="Data Science Certificate">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-2.5 16.5v-9l7 4.5-7 4.5z"/></svg>
+                Data Science
               </a>
             </div>
           </div>
@@ -2917,7 +3562,7 @@
           <div class="contact-form-panel">
             <div class="form-panel-head">
               <h3>Send a Message</h3>
-              <p>Open to AI/ML roles, freelance projects & MCP collaborations.</p>
+              <p>Open to senior AI roles, enterprise consulting & multi-agent system collaborations.</p>
             </div>
             <form class="contact-form" id="contact-form">
               <div class="form-group">
@@ -2942,7 +3587,7 @@
   </main>
 
   <footer>
-    <p>© 2026 Zain Abbas Ashraf Chodhary. Crafted with precision.</p>
+    <p>© 2026 Ali Zar Chaudhry. Crafted with precision.</p>
     <button id="scroll-top" class="interactive" aria-label="Scroll to top">↑</button>
   </footer>
 
@@ -2951,7 +3596,7 @@
     <div class="modal-content">
       <h2 class="gradient-text">Smart choice.</h2>
       <p>You found the secret. Let's build the future of AI together.</p>
-      <a href="mailto:contactzainch@gmail.com" class="modal-close interactive">Get in Touch</a>
+      <a href="mailto:alizarchoudhary@gmail.com" class="modal-close interactive">Get in Touch</a>
     </div>
   </div>
 
@@ -2963,7 +3608,7 @@
 
   <script>
     /* ═══════════════════════════════════════════
-       ZAIN ABBAS ASHRAF CHODHARY — PORTFOLIO
+       ALI ZAR CHAUDHRY — PORTFOLIO
        ═══════════════════════════════════════════ */
 
     gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
